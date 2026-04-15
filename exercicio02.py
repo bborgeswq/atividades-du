@@ -2,12 +2,11 @@
 caractere = input("Digite um caractere: ")
 
 #processamento
-letra = caractere.lower()
 
 #saída
-if letra == "a" or letra == "e" or letra == "i" or letra == "o" or letra == "u":
-    print("E uma vogal")
-elif letra.isalpha():
-    print("E uma consoante")
+if caractere == "a" or caractere == "e" or caractere == "i" or caractere == "o" or caractere == "u" or caractere == "A" or caractere == "E" or caractere == "I" or caractere == "O" or caractere == "U":
+    print("É uma vogal")
+elif (caractere >= "a" and caractere <= "z") or (caractere >= "A" and caractere <= "Z"):
+    print("É uma consoante")
 else:
-    print("E outro caractere")
+    print("É outro caractere")
